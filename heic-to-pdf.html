@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HEIC to PDF Converter - Free, Private, No Upload</title>
+<meta name="description" content="Turn HEIC photos into one PDF in your browser. Free, private, no upload and no sign-up.">
+<!-- SET YOUR DOMAIN: replace https://DOMAIN_PLACEHOLDER/ below -->
+<link rel="canonical" href="https://DOMAIN_PLACEHOLDER/heic-to-pdf">
+<meta property="og:title" content="HEIC to PDF Converter - Free, Private, No Upload">
+<meta property="og:description" content="Convert iPhone HEIC photos to JPG in your browser. No upload, no sign-up.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"HEIC to PDF Converter","applicationCategory":"MultimediaApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based HEIC to JPG, PNG and WebP converter. Files never leave your device."}</script>
+<!-- ADSTERRA: paste Social Bar / Popunder script tags here (they load after page is ready if you wrap them in a window.onload script) -->
+<style>
+:root{--bg:#f6f7f9;--sf:#fff;--tx:#12161c;--mu:#5b6573;--bd:#dde1e7;--ac:/* CHANGE ACCENT COLOR HERE */#2563eb;--acx:#fff;--ok:#12805c;--er:#c62828;--r:14px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1116;--sf:#171b22;--tx:#eef1f5;--mu:#9aa5b4;--bd:#2a313b;--ac:#5b8cff;--acx:#0b1020;--ok:#3ecf9a;--er:#ff7b72}}
+:root[data-theme=dark]{--bg:#0e1116;--sf:#171b22;--tx:#eef1f5;--mu:#9aa5b4;--bd:#2a313b;--ac:#5b8cff;--acx:#0b1020;--ok:#3ecf9a;--er:#ff7b72}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.w{max-width:960px;margin:0 auto;padding:0 16px}
+header{background:var(--sf);border-bottom:1px solid var(--bd)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:700;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+.logo svg{width:26px;height:26px;color:var(--ac)}
+.ic{background:none;border:1px solid var(--bd);border-radius:10px;width:44px;height:44px;cursor:pointer;display:grid;place-items:center}
+h1{font-size:1.75rem;line-height:1.2;margin:20px 0 6px;text-align:center}
+.sub{text-align:center;color:var(--mu);margin:0 0 4px}
+.trust{text-align:center;color:var(--ok);font-size:.9rem;font-weight:600;margin:0 0 14px}
+.card{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:14px}
+#dz{border:2px dashed var(--bd);border-radius:var(--r);padding:26px 14px;text-align:center;transition:border-color .15s,background .15s}
+#dz.over{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 8%,transparent)}
+#dz svg{width:44px;height:44px;color:var(--ac)}
+#dz p{margin:6px 0}.hint{color:var(--mu);font-size:.88rem}
+.btn{min-height:48px;padding:0 20px;border-radius:12px;border:1px solid var(--bd);background:var(--sf);cursor:pointer;font-weight:600}
+.btn.p{background:var(--ac);color:var(--acx);border-color:var(--ac)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+details.set{margin-top:12px;border:1px solid var(--bd);border-radius:12px}
+details.set summary{padding:12px 14px;cursor:pointer;font-weight:600;min-height:48px}
+.grid{display:grid;gap:14px;padding:0 14px 14px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.f label,.f .l{display:block;font-size:.88rem;color:var(--mu);margin-bottom:4px;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--bd);border-radius:10px;cursor:pointer;font-size:.92rem}
+.seg input:checked+span{background:var(--ac);color:var(--acx);border-color:var(--ac);font-weight:600}
+.seg input:focus-visible+span{outline:3px solid var(--ac);outline-offset:2px}
+input[type=range]{width:100%;min-height:44px;accent-color:var(--ac)}
+.note{font-size:.85rem;color:var(--mu);margin:0}
+#list{list-style:none;margin:14px 0 0;padding:0}
+#list li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--bd)}
+.th{width:48px;height:48px;border-radius:8px;background:var(--bg);object-fit:cover;flex:none;display:grid;place-items:center;color:var(--mu);font-size:.7rem}
+.nm{flex:1;min-width:0}.nm b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.nm small{color:var(--mu)}.st-done{color:var(--ok)}.st-error{color:var(--er)}
+#bar{height:8px;background:var(--bd);border-radius:8px;overflow:hidden;margin-top:12px}
+#bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .2s}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.act .p{flex:1 1 100%}.act .btn:not(.p){flex:1 1 140px}
+#sum{margin:12px 0 0;font-weight:600;color:var(--ok)}
+.ad{margin:32px 0;min-height:100px;border:1px dashed var(--bd);border-radius:var(--r);display:grid;place-items:center;text-align:center;color:var(--mu);font-size:.8rem;overflow:hidden}
+.ad.big{min-height:250px}
+.tr{display:grid;gap:10px;margin:0 0 8px}
+@media(min-width:640px){.tr{grid-template-columns:repeat(3,1fr)}}
+.tr div{padding:12px 14px}.tr b{display:block}.tr span{color:var(--mu);font-size:.9rem}
+section h2{font-size:1.3rem;margin:32px 0 8px}
+ol,ul{padding-left:22px}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--bd);text-align:left}
+.tw{overflow-x:auto}
+details.q{border-bottom:1px solid var(--bd)}
+details.q summary{padding:12px 0;cursor:pointer;font-weight:600;min-height:48px}
+details.q p{margin:0 0 12px;color:var(--mu)}
+footer{margin-top:40px;background:var(--sf);border-top:1px solid var(--bd);padding:20px 0 28px;font-size:.9rem;color:var(--mu)}
+footer button{background:none;border:0;color:var(--ac);cursor:pointer;min-height:44px;padding:0 10px;text-decoration:underline}
+dialog{max-width:560px;width:calc(100% - 32px);border:1px solid var(--bd);border-radius:var(--r);background:var(--sf);color:var(--tx);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+.hide{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.tools{background:var(--sf);border-bottom:1px solid var(--bd);overflow-x:auto}.tools .w{display:flex;gap:6px;align-items:center;padding-top:6px;padding-bottom:6px;white-space:nowrap}.tools b{font-size:.85rem;color:var(--mu);margin-right:4px}.tools a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;text-decoration:none;color:var(--tx);font-size:.92rem}.tools a[aria-current]{background:var(--ac);color:var(--acx);font-weight:600}body[data-mode=pdf] #pdf,body[data-mode=pdf] #fmtf{display:none}.nu{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--bd);border-radius:10px;background:var(--sf)}.tips li{color:var(--mu)}
+</style>
+</head>
+<body data-page="heic-to-pdf" data-mode="pdf" data-fmt="jpg" data-q="85">
+<header><div class="w">
+<div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="1.6"/><path d="m21 15-5-5L5 21"/></svg>HEIC Smart</div>
+<button class="ic" id="theme" aria-label="Switch light or dark theme">◐</button>
+</div></header>
+<nav class="tools" aria-label="Free tools"><div class="w"><b>Free tools</b><a href="index.html">HEIC → JPG</a><a href="heic-to-png.html">HEIC → PNG</a><a href="heic-to-pdf.html" aria-current="page">HEIC → PDF</a></div></nav>
+
+<main class="w">
+<h1>HEIC to PDF Converter</h1>
+<p class="sub">Combine HEIC photos into one PDF. Free, private, no upload.</p>
+<p class="trust">✓ Files never leave your device &nbsp;✓ No sign-up</p>
+
+<div class="card" id="tool">
+<div id="dz">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+<p><b>Drop photos here, or paste</b></p>
+<button class="btn p" id="pick" type="button">Choose photos</button>
+<p class="hint">HEIC, HEIF, JPG, PNG, WebP. Select as many as you like.</p>
+<input type="file" id="fi" accept=".heic,.heif,image/heic,image/heif,image/jpeg,image/png,image/webp" multiple hidden>
+</div>
+
+<p class="note" id="msg" role="status"></p>
+<details class="set"><summary>Settings</summary>
+<div class="grid">
+<div class="f" id="fmtf"><span class="l">Output format</span><div class="seg" id="fmt">
+<label><input type="radio" name="fmt" value="jpg" checked><span>JPG</span></label>
+<label><input type="radio" name="fmt" value="png"><span>PNG</span></label>
+<label><input type="radio" name="fmt" value="webp"><span>WebP</span></label></div></div>
+<div class="f"><label for="q">Quality: <b id="qv">90</b>%</label><input type="range" id="q" min="40" max="100" value="90"></div>
+<div class="f"><span class="l">Max width or height</span><div class="seg" id="mx">
+<label><input type="radio" name="mx" value="0" checked><span>Original</span></label>
+<label><input type="radio" name="mx" value="4096"><span>4096</span></label>
+<label><input type="radio" name="mx" value="2048"><span>2048</span></label>
+<label><input type="radio" name="mx" value="1920"><span>1920</span></label>
+<label><input type="radio" name="mx" value="1080"><span>1080</span></label></div></div>
+<div class="f"><span class="l">Target file size (JPG, WebP)</span><div class="seg" id="tg">
+<label><input type="radio" name="tg" value="0" checked><span>Off</span></label>
+<label><input type="radio" name="tg" value="200"><span>200 KB</span></label>
+<label><input type="radio" name="tg" value="500"><span>500 KB</span></label>
+<label><input type="radio" name="tg" value="1024"><span>1 MB</span></label>
+<label><input type="radio" name="tg" value="2048"><span>2 MB</span></label></div></div>
+<div class="f"><span class="l">Scale</span><div class="seg"><label><input type="radio" name="pc" value="100" checked><span>100%</span></label><label><input type="radio" name="pc" value="75"><span>75%</span></label><label><input type="radio" name="pc" value="50"><span>50%</span></label><label><input type="radio" name="pc" value="25"><span>25%</span></label></div></div>
+<div class="f"><span class="l">Fit inside width × height (px)</span><div style="display:flex;gap:8px"><input type="number" id="cw" min="16" max="12000" placeholder="Width" aria-label="Width in pixels" class="nu"><input type="number" id="ch" min="16" max="12000" placeholder="Height" aria-label="Height in pixels" class="nu"></div><p class="note">Fill one to keep proportions, or both to fit inside the box. Photos are never enlarged.</p></div>
+</div>
+<p class="note" style="padding:0 14px 14px">Location (GPS) and other metadata are removed from every converted photo automatically.</p>
+<button class="btn" id="rs" type="button" style="margin:0 14px 14px">Reset settings</button>
+</details>
+
+<div id="area" class="hide">
+<div id="bar" class="hide" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+<p class="note" id="prog" aria-live="polite"></p>
+<ul id="list"></ul>
+<div class="act">
+<button class="btn p" id="main" type="button">Convert</button>
+<button class="btn" id="pdf" type="button">Merge into one PDF</button>
+<button class="btn" id="clr" type="button">Clear all</button>
+</div>
+<p id="sum" class="hide" aria-live="polite"></p>
+</div>
+</div>
+
+<!-- ADSTERRA: paste Native Banner / Banner code inside this box -->
+<div class="ad" id="ad1"><span>Advertisement</span></div>
+
+<div class="tr">
+<div class="card"><b>Private</b><span>Photos are processed on your device.</span></div>
+<div class="card"><b>Unlimited</b><span>No limits, no watermark, no account.</span></div>
+<div class="card"><b>Works everywhere</b><span>iPhone, Android, Windows, Mac.</span></div>
+</div>
+
+<section>
+<h2>How to convert HEIC to PDF</h2>
+<ol><li>Add your HEIC photos. JPG and PNG work too.</li><li>Tap <b>Convert</b>.</li><li>Tap <b>Download PDF</b>. Each photo becomes one page, in list order.</li></ol>
+
+<h2>Why convert in your browser?</h2><ul><li><b>Private:</b> photos are not uploaded, so nobody else receives them.</li><li><b>Fast:</b> no upload wait and no queue.</li><li><b>No file cap from us:</b> the only limit is your device memory.</li><li><b>Right way up:</b> photos are rotated correctly and GPS data is removed.</li></ul>
+<!-- ADSTERRA: paste In-Content ad code inside this box -->
+<div class="ad big" id="ad2"><span>Advertisement</span></div>
+
+<h2>How to open HEIC files on Windows</h2>
+<p>Windows 11 opens HEIC after you install the free HEIF Image Extensions from the Microsoft Store. Many apps still cannot read HEIC, so converting to JPG is the simplest fix.</p>
+<h2>Open HEIC on Android</h2><p>Google Photos and many gallery apps can show HEIC, but upload forms, email and older apps often reject it. Converting to JPG avoids the problem.</p>
+<h2>Make your iPhone save JPG instead</h2>
+<ol><li>Open <b>Settings &gt; Camera &gt; Formats</b>.</li><li>Choose <b>Most Compatible</b> instead of High Efficiency.</li><li>New photos are saved as JPG. Old photos stay HEIC.</li></ol>
+<h2>HEIC vs JPG</h2>
+<div class="tw"><table><thead><tr><th>Feature</th><th>HEIC</th><th>JPG</th></tr></thead><tbody>
+<tr><td>File size</td><td>About half of JPG</td><td>Larger</td></tr>
+<tr><td>Color depth</td><td>Up to 10-bit</td><td>8-bit</td></tr>
+<tr><td>Transparency</td><td>Supported</td><td>Not supported</td></tr>
+<tr><td>Works on</td><td>Apple devices, some apps</td><td>Everything</td></tr>
+<tr><td>Best for</td><td>Saving storage</td><td>Sharing and uploading</td></tr></tbody></table></div>
+
+<h2>Frequently asked questions</h2>
+<details class="q"><summary>Can I put many HEIC photos into one PDF?</summary><p>Yes. Add them all, tap Convert, then Download PDF. Each photo becomes one page in the order shown.</p></details>
+<details class="q"><summary>Are my photos uploaded to a server?</summary><p>No. Conversion happens inside your browser. Your photos stay on your device.</p></details>
+<details class="q"><summary>Is it really free?</summary><p>Yes. There is no sign-up, no watermark and no daily limit. The site is supported by ads.</p></details>
+<details class="q"><summary>Can I convert many photos at once?</summary><p>Yes. Add as many as your device can handle, then download them together as a ZIP.</p></details>
+<details class="q"><summary>How do I get a smaller file?</summary><p>Lower the quality, pick a smaller max size, or set a target file size in Settings.</p></details>
+<details class="q"><summary>Does it work on my phone?</summary><p>Yes. It works in Safari and Chrome on iPhone and Android. Very large batches run better on a computer.</p></details>
+<details class="q"><summary>A file failed. What now?</summary><p>Check that the file is a real photo and not a damaged copy. Try again on its own, or use Chrome or Safari.</p></details>
+</section>
+<section><h2>More free tools</h2><ul><li><a href="index.html">HEIC → JPG</a></li><li><a href="heic-to-png.html">HEIC → PNG</a></li></ul></section>
+</main>
+
+<footer><div class="w">
+<button data-d="d-priv">Privacy Policy</button><button data-d="d-about">About</button><button data-d="d-terms">Terms</button><button data-d="d-con">Contact</button>
+<div>&copy; <span id="yr"></span> HEIC Smart. All rights reserved. <!-- SET YOUR DOMAIN / SITE NAME above --></div>
+</div></footer>
+
+<dialog id="d-priv"><h2>Privacy Policy</h2>
+<p>Photos you convert are processed in your browser and are never uploaded to our servers. We do not store your files.</p>
+<p>This site shows ads from third-party networks such as Adsterra. These partners may use cookies or similar technology to show and measure ads. You can limit this in your browser settings.</p>
+<p>The HEIC decoder, ZIP and PDF components load from cdnjs.cloudflare.com when needed, so that service sees your IP address and browser details. We run no analytics. Theme and settings are saved only in your browser (localStorage). We keep no copies of your photos and do not sell personal information.</p>
+<form method="dialog"><button class="btn p">Close</button></form></dialog>
+<dialog id="d-about"><h2>About</h2>
+<p>Free photo tools that run in your browser: convert HEIC to JPG or PNG, compress and resize images, and turn images into PDF. No sign-up, no upload.</p>
+<form method="dialog"><button class="btn p">Close</button></form></dialog>
+<dialog id="d-con"><h2>Contact</h2>
+<p>Questions or problems? Email <a href="mailto:CONTACT_EMAIL_PLACEHOLDER">CONTACT_EMAIL_PLACEHOLDER</a><!-- REPLACE WITH YOUR EMAIL -->.</p>
+<form method="dialog"><button class="btn p">Close</button></form></dialog>
+
+<dialog id="d-terms"><h2>Terms of Service</h2><p>This free tool is provided as is, without warranty. Check converted files before relying on them. You are responsible for having the right to convert the photos you add. We may change or remove the service at any time.</p><form method="dialog"><button class="btn p">Close</button></form></dialog>
+<noscript><p class="w">JavaScript is required to convert photos in your browser.</p></noscript>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},items=[],running=false,cancel=false,libs={},nid=0;
+var H2A="https://cdnjs.cloudflare.com/ajax/libs/heic2any/0.0.4/heic2any.min.js",
+ZIP="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+PDF="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
+var MIME={jpg:"image/jpeg",png:"image/png",webp:"image/webp"};
+var B=document.body.dataset,MODE=B.mode||"",KEY="s_"+B.page;
+$("#yr").textContent=new Date().getFullYear();
+// theme
+var root=document.documentElement;
+try{var t=localStorage.getItem("theme");if(t)root.setAttribute("data-theme",t)}catch(e){}
+$("#theme").onclick=function(){var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme:dark)").matches;var n=dark?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}};
+// dialogs
+document.querySelectorAll("[data-d]").forEach(function(b){b.onclick=function(){var d=$("#"+b.dataset.d);d.showModal?d.showModal():d.setAttribute("open","")}});
+// settings
+function val(n){return document.querySelector('input[name="'+n+'"]:checked').value}
+$("#q").oninput=function(){$("#qv").textContent=this.value;save()};
+document.querySelectorAll(".seg input").forEach(function(i){i.onchange=save});
+function save(){try{localStorage.setItem(KEY,JSON.stringify({f:val("fmt"),m:val("mx"),t:val("tg"),q:$("#q").value}))}catch(e){}}
+["fmt:fmt","mx:mx","tg:tg"].forEach(function(p){var a=p.split(":");if(B[a[1]]){var e=document.querySelector('input[name="'+a[0]+'"][value="'+B[a[1]]+'"]');if(e)e.checked=true}});if(B.q){$("#q").value=B.q;$("#qv").textContent=B.q}if(B.open)document.querySelector("details.set").open=true;
+try{var s=JSON.parse(localStorage.getItem(KEY)||"null");if(s){["fmt:f","mx:m","tg:t"].forEach(function(p){var a=p.split(":"),el=document.querySelector('input[name="'+a[0]+'"][value="'+s[a[1]]+'"]');if(el)el.checked=true});if(s.q){$("#q").value=s.q;$("#qv").textContent=s.q}}}catch(e){}
+// helpers
+function load(src){return libs[src]||(libs[src]=new Promise(function(res,rej){var e=document.createElement("script");e.src=src;e.onload=res;e.onerror=function(){delete libs[src];rej(new Error("Could not load a converter component. Check your connection and try again."))};document.head.appendChild(e)}))}
+function isHeic(f){return /\.(heic|heif)$/i.test(f.name)||/hei[cf]/i.test(f.type)}
+function fmtSize(b){return b>=1048576?(b/1048576).toFixed(1)+" MB":Math.max(1,Math.round(b/1024))+" KB"}
+function tick(){return new Promise(function(r){setTimeout(r,0)})}
+function toBitmap(f){return createImageBitmap(f).catch(function(){
+ if(!isHeic(f))throw new Error("This file type is not supported. Use HEIC, JPG, PNG or WebP.");
+ return load(H2A).then(function(){return heic2any({blob:f,toType:"image/jpeg",quality:1})}).then(function(r){return createImageBitmap(Array.isArray(r)?r[0]:r)})
+ .catch(function(e){throw new Error(e&&e.message&&/component/.test(e.message)?e.message:"This photo could not be read. It may be damaged.")})})}
+function outName(n,ext){var b=n.replace(/\.[^.]+$/,"");return b+"."+ext}
+// add files
+function add(list){var bad=[];
+ Array.prototype.forEach.call(list,function(f){
+  if(!(isHeic(f)||/^image\/(jpeg|png|webp)$/.test(f.type))){bad.push(f.name);return}
+  var it={id:++nid,file:f,name:f.name,status:"queued",err:"",blob:null,thumb:null};
+  if(!isHeic(f))it.thumb=URL.createObjectURL(f);
+  items.push(it)});
+ $("#msg").textContent=bad.length?"Not supported: "+bad.slice(0,3).join(", ")+(bad.length>3?" and "+(bad.length-3)+" more":"")+". Use HEIC, JPG, PNG or WebP.":"";
+ render()}
+$("#pick").onclick=function(){$("#fi").click()};
+$("#fi").onchange=function(){add(this.files);this.value=""};
+var dz=$("#dz");
+["dragenter","dragover"].forEach(function(e){dz.addEventListener(e,function(ev){ev.preventDefault();dz.classList.add("over")})});
+["dragleave","drop"].forEach(function(e){dz.addEventListener(e,function(ev){ev.preventDefault();dz.classList.remove("over")})});
+dz.addEventListener("drop",function(ev){add(ev.dataTransfer.files)});
+document.addEventListener("paste",function(ev){if(ev.clipboardData&&ev.clipboardData.files.length)add(ev.clipboardData.files)});
+// convert
+function run(){
+ if(running)return;running=true;cancel=false;
+ var q=items.filter(function(i){return i.status==="queued"}),total=q.length,n=0;
+ function next(){
+  if(cancel||!q.length){running=false;render();return}
+  var it=q.shift();it.status="working";n++;render(n,total);
+  return tick().then(function(){return convertOne(it)}).then(function(b){
+   if(it.thumb&&isHeic(it.file))URL.revokeObjectURL(it.thumb);
+   it.blob=b;it.ext=val("fmt");it.status="done";if(it.thumb&&!isHeic(it.file))URL.revokeObjectURL(it.thumb);it.thumb=URL.createObjectURL(b)})
+  .catch(function(e){it.status="error";it.err=e.message||"Conversion failed."})
+  .then(function(){return tick()}).then(next)}
+ next()}
+function convertOne(it){
+ var fmt=val("fmt"),mx=+val("mx"),cw=+$("#cw").value||0,ch=+$("#ch").value||0,tg=+val("tg")*1024,q0=$("#q").value/100,mime=MIME[fmt];
+ return Promise.race([toBitmap(it.file),new Promise(function(_,rej){setTimeout(function(){rej(new Error("Conversion timed out. Try a smaller photo."))},90000)})]).then(function(bmp){
+  var w=bmp.width,h=bmp.height,s=Math.min(1,mx?mx/Math.max(w,h):1,+val("pc")/100,cw?cw/w:9,ch?ch/h:9),qq=q0,tries=0,c=document.createElement("canvas"),x=c.getContext("2d");
+  function enc(){c.width=Math.max(1,Math.round(w*s));c.height=Math.max(1,Math.round(h*s));x.clearRect(0,0,c.width,c.height);if(fmt==="jpg"){x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height)}x.drawImage(bmp,0,0,c.width,c.height);return new Promise(function(r){c.toBlob(r,mime,qq)})}
+  function step(b){
+   if(!b)throw new Error("Your browser cannot save this format. Try JPG.");
+   if(tg&&fmt!=="png"&&b.size>tg&&tries<14){tries++;if(qq>0.55)qq=Math.max(0.5,qq-0.15);else s*=Math.min(0.9,Math.max(0.5,Math.sqrt(tg/b.size)*0.95));return enc().then(step)}
+   return b}
+  return enc().then(step).then(function(b){if(bmp.close)bmp.close();return b})})}
+// render
+function render(n,total){
+ var ul=$("#list");ul.textContent="";
+ items.forEach(function(it){
+  var li=document.createElement("li"),th;
+  if(it.thumb){th=document.createElement("img");th.src=it.thumb;th.alt=""}else{th=document.createElement("div");th.textContent="HEIC"}
+  th.className="th";
+  var nm=document.createElement("div");nm.className="nm";
+  var b=document.createElement("b");b.textContent=it.status==="done"?outName(it.name,it.ext):it.name;
+  var sm=document.createElement("small");
+  var lab={queued:"Waiting",working:"Converting…",done:"Done",error:it.err}[it.status];
+  sm.className="st-"+it.status;
+  sm.textContent=fmtSize(it.file.size)+(it.status==="done"?" → "+fmtSize(it.blob.size)+" · "+lab:" · "+lab);
+  nm.appendChild(b);nm.appendChild(sm);li.appendChild(th);li.appendChild(nm);
+  if(it.status==="done"){var d=document.createElement("button");d.className="ic";d.setAttribute("aria-label","Download "+it.name);d.textContent="↓";d.onclick=function(){save1(it)};li.appendChild(d)}
+  if(!running||it.status!=="working"){var r=document.createElement("button");r.className="ic";r.setAttribute("aria-label","Remove "+it.name);r.textContent="✕";r.onclick=function(){if(it.thumb)URL.revokeObjectURL(it.thumb);items=items.filter(function(x){return x!==it});render()};li.appendChild(r)}
+  ul.appendChild(li)});
+ var queued=items.filter(function(i){return i.status==="queued"}).length,done=items.filter(function(i){return i.status==="done"}),
+ err=items.filter(function(i){return i.status==="error"}).length;
+ $("#area").classList.toggle("hide",!items.length);
+ var m=$("#main");m.disabled=false;
+ if(running){m.textContent="Cancel";m.onclick=function(){cancel=true;m.disabled=true}}
+ else if(queued){m.textContent="Convert "+queued+(queued>1?" photos":" photo");m.onclick=run}
+ else if(done.length){if(MODE==="pdf"){m.textContent="Download PDF";m.onclick=function(){$("#pdf").onclick()}}else{m.textContent=done.length>1?"Download all (ZIP)":"Download";m.onclick=done.length>1?zip:function(){save1(done[0])}}}
+ else{m.textContent="Nothing to convert";m.disabled=true}
+ $("#pdf").disabled=running||!done.length;$("#clr").disabled=running;
+ var bar=$("#bar"),p=$("#prog");
+ bar.classList.toggle("hide",!running);
+ if(running&&n){var pc=Math.round((n-1)/total*100);bar.firstChild.style.width=pc+"%";bar.setAttribute("aria-valuenow",pc);p.textContent="Converting "+n+" of "+total}
+ else p.textContent=err?err+" file"+(err>1?"s":"")+" could not be converted. See the list below.":"";
+ var sum=$("#sum");
+ if(!running&&done.length){var o=0,nw=0;done.forEach(function(i){o+=i.file.size;nw+=i.blob.size});
+  sum.textContent=nw<o?"Saved "+Math.round((1-nw/o)*100)+"%: "+fmtSize(o)+" to "+fmtSize(nw):"Converted "+done.length+" photo"+(done.length>1?"s":"");sum.classList.remove("hide")}
+ else sum.classList.add("hide")}
+// downloads
+function dl(blob,name){var a=document.createElement("a"),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)}
+function ext(){return val("fmt")}
+function save1(it){dl(it.blob,outName(it.name,it.ext))}
+function uniq(used,n){var k=n,i=1;while(used[k.toLowerCase()]){k=n.replace(/(\.[^.]+)$/," ("+i+")$1");i++}used[k.toLowerCase()]=1;return k}
+function zip(){
+ var m=$("#main");m.disabled=true;m.textContent="Preparing ZIP…";
+ load(ZIP).then(function(){var z=new JSZip(),used={};items.forEach(function(i){if(i.status==="done")z.file(uniq(used,outName(i.name,i.ext)),i.blob)});return z.generateAsync({type:"blob"})})
+ .then(function(b){dl(b,"converted-photos.zip");render()}).catch(function(e){alert(e.message);render()})}
+$("#pdf").onclick=function(){
+ var done=items.filter(function(i){return i.status==="done"}),btn=this;btn.disabled=true;btn.textContent="Building PDF…";
+ load(PDF).then(function(){var pdf=null,p=Promise.resolve();
+  done.forEach(function(it,idx){p=p.then(function(){return createImageBitmap(it.blob)}).then(function(bm){
+   var w=bm.width,h=bm.height,o=w>h?"l":"p",f=it.ext==="png"?"PNG":it.ext==="webp"?"WEBP":"JPEG";if(bm.close)bm.close();
+   return new Promise(function(res){var r=new FileReader();r.onload=function(){
+    if(!pdf)pdf=new jspdf.jsPDF({orientation:o,unit:"px",format:[w,h],hotfixes:["px_scaling"]});else pdf.addPage([w,h],o);
+    pdf.addImage(r.result,f,0,0,w,h);res()};r.readAsDataURL(it.blob)})})});
+  return p.then(function(){dl(pdf.output("blob"),"converted-photos.pdf")})})
+ .catch(function(e){alert(e.message||"Could not build the PDF.")}).then(function(){btn.textContent="Merge into one PDF";render()})};
+$("#clr").onclick=function(){items.forEach(function(i){if(i.thumb)URL.revokeObjectURL(i.thumb)});items=[];render()};
+$("#rs").onclick=function(){try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+render();
+})();
+</script>
+</body>
+</html>
