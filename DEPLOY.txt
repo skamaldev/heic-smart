@@ -2,8 +2,8 @@ HEIC SMART - DEPLOY (beginner steps)
 1. Unzip this file. You get index.html, heic-to-png.html, heic-to-pdf.html, sitemap.xml, robots.txt.
 2. Test locally: double-click index.html (needs internet for the HEIC decoder).
 3. Replace the placeholders in ALL files (use any editor's Find & Replace):
-   DOMAIN_PLACEHOLDER        -> your domain, e.g. mysite.com (or your-project.pages.dev for now)
-   CONTACT_EMAIL_PLACEHOLDER -> your real email
+   https://heic-smart.kraj.workers.dev        -> your domain, e.g. mysite.com (or your-project.pages.dev for now)
+   heicsmart.support@gmail.com -> your real email
 4. Cloudflare Pages: dash.cloudflare.com > Workers & Pages > Create > Pages > Upload assets.
    Drag the unzipped files in and deploy.
 5. After approval, paste Adsterra codes where the files say "ADSTERRA".
