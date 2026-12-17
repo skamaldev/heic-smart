@@ -1,5 +1,3 @@
-
 User-agent: *
 Allow: /
-
 Sitemap: https://heic-smart.kraj.workers.dev/sitemap.xml
