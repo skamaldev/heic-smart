@@ -1,0 +1,6 @@
+.git
+.assetsignore
+wrangler.jsonc
+.wrangler
+node_modules
+DEPLOY.txt

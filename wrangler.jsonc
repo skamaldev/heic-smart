@@ -1,0 +1,11 @@
+{
+  "name": "heic-smart",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  },
+  "observability": {
+    "enabled": false
+  },
+  "previews": {}
+}
